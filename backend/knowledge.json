@@ -1,0 +1,78 @@
+{
+  "company": {
+    "name": "AgentValley AI",
+    "tagline": "Every lead. Every time. No excuses.",
+    "description": "AgentValley is your AI transformation partner. We build AI agents that respond, qualify, and follow up on every lead instantly, around the clock, in your brand voice.",
+    "what_we_do": "We audit your pipeline, map drop-off points, and deploy AI voice, workflow, and custom tools.",
+    "location": "Bangalore",
+    "email": "hello@agentvalley.ai"
+  },
+  "stats": {
+    "lead_response_time": "Under 60 seconds",
+    "contact_rate": "97% contact rate achieved",
+    "availability": "24/7/365, all timezones"
+  },
+  "services": [
+    {
+      "name": "AI Voice Agents",
+      "tagline": "Human-grade inbound/outbound calling.",
+      "highlights": ["Calls leads under 60 seconds", "Qualifies and books meetings", "24/7 support"]
+    },
+    {
+      "name": "AI Custom Development",
+      "tagline": "Bespoke AI software and property matching engines.",
+      "highlights": ["Custom dashboards & internal tools", "Lead scoring models", "Data-driven rules"]
+    },
+    {
+      "name": "AI Workflows",
+      "tagline": "End-to-end automation of your processes.",
+      "highlights": ["Lead flow mapping", "CRM data entry automation", "Automated client follow-up"]
+    },
+    {
+      "name": "AI Content Engine",
+      "tagline": "listings, social media, and email production.",
+      "highlights": ["Multi-channel campaigns", "Brand-trained voice", "Maintains active pipeline"]
+    },
+    {
+      "name": "AI Training",
+      "tagline": "Hands-on enablement workshops for teams.",
+      "highlights": ["Interactive workshops", "Standard playbooks", "Ongoing Q&A support"]
+    },
+    {
+      "name": "AI Chatbots",
+      "tagline": "Conversational AI for websites and messaging channels.",
+      "highlights": ["Website chat widgets", "WhatsApp & Messenger bots", "Lead capture and qualification", "Brand-trained voice"]
+    }
+  ],
+  "pricing_policy": "Pricing depends on setup, market, and lead volume. We walk you through details on a quick call.",
+  "process": [
+    "1. System Audit: Map lead flow and drop-off points.",
+    "2. Build & Integrate: Custom AI system live in 14 days.",
+    "3. Launch & Optimize: Weekly performance tuning."
+  ],
+  "integrations": {
+    "crm": ["HubSpot", "Salesforce", "GoHighLevel", "Follow Up Boss", "kvCORE", "Zoho"],
+    "calendar": ["Google Calendar", "Outlook", "Calendly"],
+    "communication": ["Twilio", "VAPI", "Make.com", "Zapier"],
+    "lead_sources": ["Zillow", "Realtor.com", "Meta Ads", "Google Ads"]
+  },
+  "results": [
+    "Real Estate (UAE): Contact rate increased from 23% to 97% in 14 days, 4x lead volume with same headcount.",
+    "Dental Clinic: Anna voice agent handles bookings, achieving 0% missed calls in 30 days."
+  ],
+  "founders": {
+    "main": "Uttam Gupta: Built GrowthSchool to $50M revenue (backed by Sequoia & Owl Ventures) and Outskill community to 10M people. 170K+ social followers.",
+    "cofounder": "Bhargava Venkata: 12+ years across product, growth, and marketing, with 7+ years as founder."
+  },
+  "strategy_call": {
+    "duration": "30 minutes",
+    "cost": "Free",
+    "booking_link": "https://cal.com/agentvalley-team-discovery/30-min-discovery-call"
+  },
+  "suggested_questions": [
+    "What does AgentValley do?",
+    "Can I see a voice agent demo?",
+    "How fast can you deploy?",
+    "Book a strategy call"
+  ]
+}
